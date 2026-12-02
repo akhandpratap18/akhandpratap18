@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" role="presentation">
+  <defs>
+    <linearGradient id="div-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3884F2" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#3884F2" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#E0C49E" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#9980F2" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#9980F2" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="div-spark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F5F2ED" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#6BB8FF" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#3884F2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <line x1="20" y1="12" x2="880" y2="12" stroke="url(#div-line)" stroke-width="1.2"/>
+
+  <!-- Center 4-point Star -->
+  <path d="M450 5 L452 10 L457 12 L452 14 L450 19 L448 14 L443 12 L448 10 Z" fill="#E0C49E">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Gliding Starlight Pulse -->
+  <circle cx="80" cy="12" r="6" fill="url(#div-spark)">
+    <animate attributeName="cx" values="60;840;60" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.9;0.9;0;0.9;0.9;0" dur="9s" repeatCount="indefinite"/>
+  </circle>
+</svg>

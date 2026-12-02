@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="304" viewBox="0 0 900 304" role="img" aria-label="Akhand Pratap Singh Terminal HUD">
+  <defs>
+    <linearGradient id="t-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1320"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="t-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#141C2E"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="t-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3884F2" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#9980F2" stop-opacity="0.35"/>
+    </linearGradient>
+    <clipPath id="t-clip">
+      <rect x="1" y="1" width="898" height="302" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: "SF Mono", ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Helvetica, Arial, sans-serif; }
+    @keyframes fadeSlide {
+      0% { opacity: 0; transform: translateY(4px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .l1 { animation: fadeSlide 0.35s ease-out 0.10s backwards; }
+    .l2 { animation: fadeSlide 0.35s ease-out 0.35s backwards; }
+    .l3 { animation: fadeSlide 0.35s ease-out 0.60s backwards; }
+    .l4 { animation: fadeSlide 0.35s ease-out 0.85s backwards; }
+    .l5 { animation: fadeSlide 0.35s ease-out 1.10s backwards; }
+    .l6 { animation: fadeSlide 0.35s ease-out 1.35s backwards; }
+    .l7 { animation: fadeSlide 0.35s ease-out 1.60s backwards; }
+    .l8 { animation: fadeSlide 0.35s ease-out 1.85s backwards; }
+    @media (prefers-reduced-motion: reduce) {
+      .l1, .l2, .l3, .l4, .l5, .l6, .l7, .l8 { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#t-clip)">
+    <rect x="0" y="0" width="900" height="304" fill="url(#t-bg)"/>
+
+    <!-- macOS Window Bar -->
+    <rect x="0" y="0" width="900" height="36" fill="url(#t-bar)"/>
+    <line x1="0" y1="36" x2="900" y2="36" stroke="#24314A" stroke-width="1"/>
+    <circle cx="22" cy="18" r="5.5" fill="#FF5F56"/>
+    <circle cx="42" cy="18" r="5.5" fill="#FFBD2E"/>
+    <circle cx="62" cy="18" r="5.5" fill="#27C93F"/>
+    <text x="450" y="22" text-anchor="middle" class="mono" font-size="11.5" fill="#8B9BB4">akhand@constella-orbit  —  zsh  —  akhand --whoami --honest</text>
+
+    <!-- Terminal Lines with Smooth Staggered Entrance (accessible + readable at t=0 in static viewers) -->
+    <g class="mono" font-size="13">
+      <!-- Prompt Command -->
+      <g class="l1">
+        <text x="28" y="68" fill="#34D399" font-weight="700">❯</text>
+        <text x="46" y="68" fill="#F5F2ED" font-weight="600">akhand <tspan fill="#6BB8FF">--whoami</tspan> <tspan fill="#E0C49E">--honest</tspan></text>
+      </g>
+
+      <!-- Line 1 -->
+      <g class="l2">
+        <text x="46" y="98" fill="#6BB8FF">experience</text>
+        <text x="150" y="98" fill="#526482">::</text>
+        <text x="176" y="98" fill="#E8F2FF">Infosys Intern  <tspan fill="#526482">|</tspan>  iOS Student Developer Program</text>
+      </g>
+
+      <!-- Line 2 -->
+      <g class="l3">
+        <text x="46" y="124" fill="#E0C49E">flagship</text>
+        <text x="150" y="124" fill="#526482">::</text>
+        <text x="176" y="124" fill="#F5F2ED">Constella — World of Wonders  <tspan fill="#34D399">[LIVE @ weareconstella.app]</tspan></text>
+      </g>
+
+      <!-- Line 3 -->
+      <g class="l4">
+        <text x="46" y="150" fill="#9980F2">interests</text>
+        <text x="150" y="150" fill="#526482">::</text>
+        <text x="176" y="150" fill="#C7D6EE">SwiftUI craft, GenAI Models, RAG pipelines, LLMs, 3D/AR &amp; DSA</text>
+      </g>
+
+      <!-- Line 4 -->
+      <g class="l5">
+        <text x="46" y="176" fill="#6BB8FF">open_src</text>
+        <text x="150" y="176" fill="#526482">::</text>
+        <text x="176" y="176" fill="#C7D6EE">GSSoC '24  ·  Hacktoberfest '24  ·  Organic Maps (iOS)</text>
+      </g>
+
+      <!-- Line 5 -->
+      <g class="l6">
+        <text x="46" y="202" fill="#E0C49E">xcode_log</text>
+        <text x="150" y="202" fill="#526482">::</text>
+        <text x="176" y="202" fill="#A9BBD6">"Indexing..." has watched me grow as an engineer; still undefeated</text>
+      </g>
+
+      <!-- Line 6 -->
+      <g class="l7">
+        <text x="46" y="228" fill="#9980F2">fuel_api</text>
+        <text x="150" y="228" fill="#526482">::</text>
+        <text x="176" y="228" fill="#A9BBD6">HTTP 418 I'm a teapot  <tspan fill="#6E82A3">(runs on dark mode, curiosity &amp; 2:14 AM commits)</tspan></text>
+      </g>
+
+      <!-- Line 7: Ready Prompt -->
+      <g class="l8">
+        <text x="28" y="268" fill="#34D399" font-weight="700">❯</text>
+        <text x="46" y="268" fill="#8B9BB4">echo "Always up for building wild iOS, AI, or full-stack ideas — say hi!"</text>
+        <rect x="618" y="256" width="8" height="15" rx="1.5" fill="#6BB8FF">
+          <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.05s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="898" height="302" rx="14" fill="none" stroke="url(#t-border)" stroke-width="1.3"/>
+</svg>
