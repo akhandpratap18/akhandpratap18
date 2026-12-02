@@ -1,4 +1,4 @@
-name: Generate Cosmic Contribution Snake
+name: Generate Contribution Snake
 
 on:
   schedule:
@@ -17,13 +17,13 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Generate Constella-themed contribution snake SVGs
+      - name: Generate GitHub contribution snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/cosmic-snake-dark.svg?palette=github-dark&color_snake=#E0C49E&color_dots=#161b22,#1A2B5E,#2752A3,#3884F2,#6BB8FF
-            dist/cosmic-snake-light.svg?palette=github-light&color_snake=#3884F2&color_dots=#ebedf0,#cfe3ff,#8fc0ff,#3884F2,#1A2B5E
+            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake-light.svg?palette=github-light
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
