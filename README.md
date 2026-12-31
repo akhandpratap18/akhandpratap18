@@ -1,101 +1,60 @@
-## Hi, I'm Akhand Pratap Singh
+<p align="center"><img src="./assets/hero.svg" width="100%" alt="Akhand Pratap Singh: iOS developer, GDG Lead, Infosys Intern and open source contributor"></p>
 
-Software developer, **Infosys Intern**, **GDG Lead**, and **iOS Student Developer Program** alum. I build native Apple apps, cloud-backed systems, and AI workflows, and occasionally spend two hours automating a five-minute task.
+<p align="center"><a href="https://www.linkedin.com/in/akhandpratapsinghgeu18">LinkedIn</a> &nbsp;&nbsp; <a href="https://leetcode.com/u/akhandpratapsingh18/">LeetCode</a> &nbsp;&nbsp; <a href="https://weareconstella.app">Constella</a> &nbsp;&nbsp; <a href="mailto:akhandpratapsingh1817@gmail.com">Email</a></p>
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/akhandpratapsinghgeu18" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-akhandpratapsinghgeu18-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://leetcode.com/u/akhandpratapsingh18/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/LeetCode-akhandpratapsingh18-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode" />
-  </a>
-  <a href="https://weareconstella.app" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Constella-Live_App-2EA043?style=flat-square&logo=apple&logoColor=white" alt="Constella Live App" />
-  </a>
-  <a href="mailto:akhandpratapsingh1817@gmail.com">
-    <img src="https://img.shields.io/badge/Email-akhandpratapsingh1817@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+## About me
 
-<br/>
+I'm a software developer who likes apps that feel at home on Apple devices. I also lead a GDG community, explore cloud and AI workflows, and will happily spend two hours automating a five-minute task.
 
-<div align="center">
-  <img src="./assets/terminal.svg" alt="Akhand Pratap Singh terminal profile" width="100%" />
-</div>
-
----
-
-### What I've Been Up To
-
-- **GDG Lead:** Organizing developer workshops, hands-on sessions, and tech communities around Cloud, AI, and practical engineering.
-- **Infosys Intern:** Working on production engineering, enterprise software practices, and learning how systems hold up outside `localhost`.
-- **iOS Student Developer Program:** Built native iOS/iPadOS software using SwiftUI, UIKit, ARKit/RealityKit, and Apple's on-device capabilities.
-- **Shipped [Constella](https://weareconstella.app):** Designed and launched a live iPadOS/iOS astronomy app powered by SwiftUI, 3D/AR, and Supabase *(linked to the live app rather than just another repo)*.
-- **Cloud & AI Workflows:** Actively exploring GCP, Docker, Supabase, GenAI models, RAG pipelines, LLMs, and agentic developer workflows. Also recently got my hands on **Antigravity** 😉 (easily the most fun productivity upgrade in my setup lately).
-- **Open Source:** Contributed during **GSSoC '24**, **Hacktoberfest '24**, and iOS projects like **Organic Maps**.
-
----
-
-### Timeline
-
-```text
-* 2026 (HEAD -> main)  Got my hands on Antigravity 😉 · deep into Cloud & AI Workflows
-* 2026 (tag: live)     Infosys Intern · shipped Constella (weareconstella.app)
-* 2025                 GDG Lead · iOS Student Developer Program
-* 2024                 GSSoC '24 & Hacktoberfest '24 · DSA, WebDev & C++ grind
-```
-
----
-
-### Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=swift,apple,py,cpp,c,ts,js,react,supabase,postgres,firebase,gcp,docker,vercel,git,html,css&perline=9&theme=dark" alt="Languages and Tools" />
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/SwiftUI-161B22?style=flat-square&logo=swift&logoColor=F05138" alt="SwiftUI" />
-  <img src="https://img.shields.io/badge/Xcode-161B22?style=flat-square&logo=xcode&logoColor=147EFB" alt="Xcode" />
-  <img src="https://img.shields.io/badge/ARKit_%26_RealityKit-161B22?style=flat-square&logo=apple&logoColor=white" alt="ARKit and RealityKit" />
-  <img src="https://img.shields.io/badge/GenAI_%26_LLMs-161B22?style=flat-square&logo=openai&logoColor=74AA9C" alt="GenAI and LLMs" />
-  <img src="https://img.shields.io/badge/RAG_%26_AI_Workflows-161B22?style=flat-square&logo=langchain&logoColor=3FB950" alt="RAG and AI Workflows" />
-  <img src="https://img.shields.io/badge/Cloud_(GCP)-161B22?style=flat-square&logo=googlecloud&logoColor=4285F4" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/Jupyter-161B22?style=flat-square&logo=jupyter&logoColor=F37626" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/Streamlit-161B22?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
-</p>
-
----
-
-### Activity & Problem Solving
-
-<div align="center">
+## Apps I've built
 
 <p align="center">
-  <a href="https://github.com/akhandpratap18">
-    <img height="185" src="https://streak-stats.demolab.com?user=akhandpratap18&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=3FB950&currStreakLabel=58A6FF" alt="GitHub Streak" />
-  </a>
-  <a href="https://leetcode.com/u/akhandpratapsingh18/" target="_blank" rel="noreferrer">
-    <img height="185" src="https://leetcard.jacoblin.cool/akhandpratapsingh18?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats" />
-  </a>
+<a href="https://weareconstella.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/constella-dark.svg"><img src="./assets/constella-light.svg" width="410" alt="Constella, a live astronomy app for iPad and iPhone"></picture></a>
+<a href="https://github.com/akhandpratap18/DistrictMesh-by-CupertinoCrew"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/districtmesh-dark.svg"><img src="./assets/districtmesh-light.svg" width="410" alt="DistrictMesh, a hybrid event app in Swift"></picture></a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akhandpratap18/akhandpratap18/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akhandpratap18/akhandpratap18/output/github-snake-light.svg" />
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/akhandpratap18/akhandpratap18/output/github-snake-dark.svg" width="96%" />
-</picture>
+## Merged upstream
 
-</div>
+Real pull requests, reviewed and merged into [OTPKit](https://github.com/OneBusAway/otpkit), OneBusAway's Swift trip-planning library.
 
----
+<p align="center">
+<a href="https://github.com/OneBusAway/otpkit/pull/324"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/location-dark.svg"><img src="./assets/location-light.svg" width="410" alt="Merged: async current location in OTPKit"></picture></a>
+<a href="https://github.com/OneBusAway/otpkit/pull/325"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/traits-dark.svg"><img src="./assets/traits-light.svg" width="410" alt="Merged: modern trait change handling in OTPKit"></picture></a>
+<a href="https://github.com/OneBusAway/otpkit/pull/318"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tests-dark.svg"><img src="./assets/tests-light.svg" width="410" alt="Merged: Dynamic Type and view tests in OTPKit"></picture></a>
+<a href="https://github.com/OneBusAway/otpkit/pull/320"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/html-dark.svg"><img src="./assets/html-light.svg" width="410" alt="Merged: stricter HTML tag detection in OTPKit"></picture></a>
+</p>
+
+**In review** (as of 31 December 2026)
+
+- **Kiwix:** [skip nil bookmarks during revalidation](https://github.com/kiwix/kiwix-apple/pull/1933)
+- **OneBusAway iOS:** [fix Swift 6.3 compiler warnings](https://github.com/OneBusAway/onebusaway-ios/pull/3150)
+- **Firebase Quickstart:** [alert on failed sign-in](https://github.com/firebase/quickstart-ios/pull/1893) and [resolve Swift 6 warnings](https://github.com/firebase/quickstart-ios/pull/1892)
+- **Catrobat:** [replace deprecated iOS APIs](https://github.com/Catrobat/Catty/pull/1858)
+- **OTPKit:** [accessibility contrast](https://github.com/OneBusAway/otpkit/pull/326) and [Favorites and Recents sheets](https://github.com/OneBusAway/otpkit/pull/323)
+
+## My toolbox
+
+| Area | Tools |
+|---|---|
+| Apple | Swift, SwiftUI, UIKit, ARKit, RealityKit, Xcode |
+| Backend and cloud | Supabase, PostgreSQL, Firebase, GCP, Docker |
+| AI | GenAI, LLMs, RAG, agentic workflows |
+| Also fluent enough | Python, C++, TypeScript, React |
+
+## LeetCode
+
+<p align="center"><a href="https://leetcode.com/u/akhandpratapsingh18/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/akhandpratapsingh18?animation=false&theme=dark"><img src="https://leetcard.jacoblin.cool/akhandpratapsingh18?animation=false&theme=light" width="500" alt="Akhand's LeetCode statistics"></picture></a></p>
+
+## Release notes
+
+- **2026:** Infosys Intern. Shipped Constella. Went deep on cloud and AI workflows.
+- **2025:** GDG Lead and iOS Student Developer Program.
+- **2024:** GSSoC and Hacktoberfest.
 
 <details>
-<summary>a few honest footnotes</summary>
-<br/>
+<summary>Known issues</summary>
 
-- `Xcode Indexing...` has tested my patience more than any hard graph problem on LeetCode.
-- If a task can be turned into a cloud or AI workflow, I will probably over-engineer it first and simplify it later.
-- Still figuring out how much of my recent velocity is skill vs. getting my hands on Antigravity 😉.
-- Always up for talking iOS, Cloud, AI workflows, GDG community stuff, or interesting ideas: [akhandpratapsingh1817@gmail.com](mailto:akhandpratapsingh1817@gmail.com).
+- Xcode indexing has tested my patience more than any hard graph problem.
+- May over-engineer a workflow before simplifying it. A fix is not scheduled.
 
 </details>
