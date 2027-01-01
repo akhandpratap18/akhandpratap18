@@ -37,17 +37,18 @@ Software developer, **Infosys Intern**, **GDG Lead**, and **iOS Student Develope
 ### Open Source Contributions
 
 <!-- OSS:START -->
-**9 merged pull requests** in public repositories I don't own.
+**19 merged pull requests** in public repositories I don't own.
 
 #### Organizations
 
 | Owner | Merged | Open |
 |---|---|---|
-| **[OneBusAway](https://github.com/OneBusAway)** | [otpkit#318](https://github.com/OneBusAway/otpkit/pull/318) [otpkit#320](https://github.com/OneBusAway/otpkit/pull/320) [otpkit#321](https://github.com/OneBusAway/otpkit/pull/321) [otpkit#324](https://github.com/OneBusAway/otpkit/pull/324) [otpkit#325](https://github.com/OneBusAway/otpkit/pull/325) | [onebusaway-ios#3150](https://github.com/OneBusAway/onebusaway-ios/pull/3150) [otpkit#323](https://github.com/OneBusAway/otpkit/pull/323) [otpkit#326](https://github.com/OneBusAway/otpkit/pull/326) |
+| **[OneBusAway](https://github.com/OneBusAway)** | [onebusaway-ios#3150](https://github.com/OneBusAway/onebusaway-ios/pull/3150) [otpkit#318](https://github.com/OneBusAway/otpkit/pull/318) [otpkit#320](https://github.com/OneBusAway/otpkit/pull/320) [otpkit#321](https://github.com/OneBusAway/otpkit/pull/321) [otpkit#323](https://github.com/OneBusAway/otpkit/pull/323) [otpkit#324](https://github.com/OneBusAway/otpkit/pull/324) [otpkit#325](https://github.com/OneBusAway/otpkit/pull/325) [otpkit#326](https://github.com/OneBusAway/otpkit/pull/326) [otpkit#327](https://github.com/OneBusAway/otpkit/pull/327) | [onebusaway-ios#3156](https://github.com/OneBusAway/onebusaway-ios/pull/3156) [onebusaway-ios#3157](https://github.com/OneBusAway/onebusaway-ios/pull/3157) [onebusaway-ios#3158](https://github.com/OneBusAway/onebusaway-ios/pull/3158) |
+| **[firebase](https://github.com/firebase)** | [quickstart-ios#1892](https://github.com/firebase/quickstart-ios/pull/1892) [quickstart-ios#1893](https://github.com/firebase/quickstart-ios/pull/1893) [quickstart-ios#1894](https://github.com/firebase/quickstart-ios/pull/1894) [quickstart-ios#1895](https://github.com/firebase/quickstart-ios/pull/1895) [quickstart-ios#1896](https://github.com/firebase/quickstart-ios/pull/1896) | – |
+| **[kiwix](https://github.com/kiwix)** | [kiwix-apple#1933](https://github.com/kiwix/kiwix-apple/pull/1933) | [kiwix-apple#1937](https://github.com/kiwix/kiwix-apple/pull/1937) [kiwix-apple#1938](https://github.com/kiwix/kiwix-apple/pull/1938) |
 | **[meshery](https://github.com/meshery)** | [meshery#13132](https://github.com/meshery/meshery/pull/13132) | – |
 | **[Catrobat](https://github.com/Catrobat)** | – | [Catty#1858](https://github.com/Catrobat/Catty/pull/1858) |
-| **[firebase](https://github.com/firebase)** | – | [quickstart-ios#1892](https://github.com/firebase/quickstart-ios/pull/1892) [quickstart-ios#1893](https://github.com/firebase/quickstart-ios/pull/1893) |
-| **[kiwix](https://github.com/kiwix)** | – | [kiwix-apple#1933](https://github.com/kiwix/kiwix-apple/pull/1933) |
+| **[scribe-org](https://github.com/scribe-org)** | – | [Scribe-iOS#664](https://github.com/scribe-org/Scribe-iOS/pull/664) |
 
 #### Community projects
 
